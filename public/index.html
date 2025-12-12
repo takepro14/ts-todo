@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo App with Filter</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Todoリスト</h1>
+
+      <div class="input-section">
+        <input id="todo-input" type="text" placeholder="やることを入力..." />
+        <button id="add-button">追加</button>
+      </div>
+
+      <div class="filters">
+        <button data-filter="all">すべて</button>
+        <button data-filter="active">未完了</button>
+        <button data-filter="completed">完了済み</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+
+    <script src="/bundle.js"></script>
+  </body>
+</html>
